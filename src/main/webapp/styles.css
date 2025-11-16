@@ -1,0 +1,181 @@
+/* General Body Style */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #E0F7FA; /* Light Sky Blue */
+    margin: 0;
+    padding: 0;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; /* Ensure body takes at least full viewport height */
+}
+
+/* Header Style */
+header {
+    background: #34495E; /* Dark Slate Blue */
+    color: #ECF0F1; /* Light Grey */
+    padding: 15px 20px;
+    text-align: center;
+    border-radius: 8px 8px 0 0;
+    margin-bottom: 20px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    color: #ECF0F1;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 15px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.form-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+/* Form Label Style */
+.form-container label {
+    font-size: 16px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+/* Form Input Style */
+.form-input {
+    width: 100%;
+    max-width: 400px;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+/* Container Style */
+.container {
+    width: 80%;
+    max-width: 900px;
+    margin: 80px auto 20px; /* Adjust margin to accommodate fixed header */
+    min-height: calc(100vh - 120px); /* Ensure enough space for content */
+    padding: 20px;
+    background: #F5F5F5; /* Light Gray */
+    border-radius: 8px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Main Content Style */
+main {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+h2 {
+    color: #2C3E50; /* Dark Slate Gray */
+    margin-bottom: 30px;
+    font-size: 24px;
+}
+
+/* Button Styles */
+.button-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.button {
+    background: #2980b9; /* Blue */
+    color: #fff;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 18px;
+    text-decoration: none;
+    margin: 10px;
+    transition: background 0.3s ease, transform 0.3s ease;
+    display: inline-block;
+}
+
+.button:hover {
+    background: #3498db; /* Lighter Blue */
+    transform: scale(1.05);
+}
+
+.button:active {
+    background: #1f65a8; /* Darker Blue */
+}
+
+/* Table Styles */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+    border: 1px solid #ddd;
+}
+
+th {
+    background-color: #f2f2f2;
+}
+
+/* Success Message Style */
+.success-message {
+    color: green;
+    background-color: #e0f8e0;
+    border: 1px solid #b2d8b2;
+    padding: 10px;
+    border-radius: 5px;
+    margin-left: 10px;
+    width: 90%;
+    max-width: 900px;
+    margin: 10px auto;
+}
+
+/* Footer Style */
+.footer {
+    background-color: #2C3E50; /* Dark Slate Blue */
+    color: #ECF0F1; /* Light Grey */
+    text-align: center;
+    padding: 20px;
+    width: 100%;
+    font-size: 14px;
+}
+
+.footer a {
+    color: #F39C12; /* Bright Orange for links */
+    text-decoration: none;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
+
+/* No Transactions Style */
+.no-transactions {
+    text-align: center;
+    padding: 20px;
+}
